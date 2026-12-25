@@ -30,7 +30,7 @@ export function modelPort(complete) {
 
 export class Bridge {
   #tail=Promise.resolve()
-  constructor({dir,scope,complete,select,search=async()=>[]}){
+  constructor({dir,scope,complete,select,timeoutMs=30000,search=async()=>[]}){
     if(!Array.isArray(scope)||scope.length!==3||scope.some(s=>typeof s!=='string'||!s.trim()))throw Error('trusted [tenant,user,space] required')
     mkdirSync(dir,{recursive:true})
     const path=join(dir,createHash('sha256').update(JSON.stringify(scope)).digest('hex')+'.sqlite')
@@ -43,7 +43,7 @@ export class Bridge {
       return {items:ids.slice(0,limit).map(id=>({header:{id}}))}
     }}},this.store,()=>{throw Error('catalog scanning disabled')})
     this.select=select
-    if(complete)this.router=new DshRouter(modelPort(complete),()=>({provider:'port',model:'json'}))
+    if(complete)this.router=new DshRouter(modelPort(complete),()=>({provider:'port',model:'json'}),timeoutMs)
   }
   close(){this.db.close();this.refs.close();this.store.close()}
   history(id){

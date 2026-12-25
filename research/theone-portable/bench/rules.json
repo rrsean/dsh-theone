@@ -1,0 +1,307 @@
+{
+  "mode": "rules",
+  "summary": {
+    "routed": {
+      "pass": 5,
+      "n": 17
+    },
+    "returns": {
+      "pass": 0,
+      "n": 9
+    },
+    "groups": {
+      "A": {
+        "pass": 2,
+        "n": 8
+      },
+      "B": {
+        "pass": 1,
+        "n": 4
+      },
+      "C": {
+        "pass": 0,
+        "n": 1
+      },
+      "D": {
+        "pass": 0,
+        "n": 1
+      },
+      "E": {
+        "pass": 2,
+        "n": 3
+      }
+    },
+    "errors": [],
+    "userTurns": 24,
+    "modelTurns": 0,
+    "calls": 0,
+    "rechecks": 0,
+    "missingReceipts": 0,
+    "serviceMs": null,
+    "singleMs": null,
+    "multiMs": null,
+    "wallMs": {
+      "n": 24,
+      "total": 90.59,
+      "mean": 3.7745833333333336,
+      "p50": 2.2,
+      "p95": 9.1
+    },
+    "input": null,
+    "output": null,
+    "tokensPerModelTurn": null,
+    "tokensPerUserTurn": {
+      "n": 24,
+      "total": 0,
+      "mean": 0,
+      "p50": 0,
+      "p95": 0
+    }
+  },
+  "rows": [
+    {
+      "id": 1,
+      "group": "A",
+      "calls": [],
+      "references": [],
+      "outcome": "new",
+      "anchor": 1,
+      "focus": 1,
+      "wallMs": 29.34
+    },
+    {
+      "id": 2,
+      "group": "A",
+      "calls": [],
+      "references": [],
+      "outcome": "new",
+      "anchor": 2,
+      "focus": 2,
+      "wallMs": 8.3
+    },
+    {
+      "id": 3,
+      "group": "A",
+      "calls": [],
+      "references": [],
+      "outcome": "new",
+      "anchor": 3,
+      "focus": 3,
+      "wallMs": 2.94
+    },
+    {
+      "id": 4,
+      "group": "A",
+      "calls": [],
+      "references": [],
+      "outcome": "new",
+      "anchor": 4,
+      "focus": 4,
+      "wallMs": 2.53
+    },
+    {
+      "id": 5,
+      "group": "A",
+      "calls": [],
+      "references": [],
+      "outcome": "new",
+      "anchor": 5,
+      "focus": 5,
+      "wallMs": 2.17
+    },
+    {
+      "id": 6,
+      "group": "A",
+      "calls": [],
+      "references": [],
+      "outcome": "existing",
+      "anchor": 5,
+      "focus": 5,
+      "wallMs": 2.01
+    },
+    {
+      "id": 7,
+      "group": "A",
+      "calls": [],
+      "references": [],
+      "outcome": "new",
+      "anchor": 7,
+      "focus": 7,
+      "wallMs": 2.86
+    },
+    {
+      "id": 8,
+      "group": "A",
+      "calls": [],
+      "references": [],
+      "outcome": "clarify",
+      "wallMs": 0.56
+    },
+    {
+      "id": 9,
+      "group": "B",
+      "calls": [],
+      "references": [],
+      "outcome": "new",
+      "anchor": 9,
+      "focus": 9,
+      "wallMs": 3.96
+    },
+    {
+      "id": 10,
+      "group": "B",
+      "calls": [],
+      "references": [],
+      "outcome": "new",
+      "anchor": 10,
+      "focus": 10,
+      "wallMs": 1.98
+    },
+    {
+      "id": 11,
+      "group": "B",
+      "calls": [],
+      "references": [],
+      "outcome": "new",
+      "anchor": 11,
+      "focus": 11,
+      "wallMs": 2.2
+    },
+    {
+      "id": 12,
+      "group": "B",
+      "calls": [],
+      "references": [],
+      "outcome": "new",
+      "anchor": 12,
+      "focus": 12,
+      "wallMs": 1.48
+    },
+    {
+      "id": 13,
+      "group": "C",
+      "calls": [],
+      "references": [],
+      "outcome": "new",
+      "anchor": 13,
+      "focus": 13,
+      "wallMs": 2.38
+    },
+    {
+      "id": 14,
+      "group": "C",
+      "calls": [],
+      "references": [],
+      "outcome": "existing",
+      "anchor": 13,
+      "focus": 13,
+      "wallMs": 0.99
+    },
+    {
+      "id": 15,
+      "group": "C",
+      "calls": [],
+      "references": [],
+      "outcome": "new",
+      "anchor": 15,
+      "focus": 15,
+      "wallMs": 1.09
+    },
+    {
+      "id": 16,
+      "group": "C",
+      "calls": [],
+      "references": [],
+      "outcome": "clarify",
+      "wallMs": 0.37
+    },
+    {
+      "id": 17,
+      "group": "D",
+      "calls": [],
+      "references": [],
+      "outcome": "new",
+      "anchor": 17,
+      "focus": 17,
+      "wallMs": 2.27
+    },
+    {
+      "id": 18,
+      "group": "D",
+      "calls": [],
+      "references": [],
+      "outcome": "event",
+      "focusUnchanged": true
+    },
+    {
+      "id": 19,
+      "group": "D",
+      "calls": [],
+      "references": [],
+      "outcome": "new",
+      "anchor": 19,
+      "focus": 19,
+      "wallMs": 1.87
+    },
+    {
+      "id": 20,
+      "group": "E",
+      "calls": [],
+      "references": [],
+      "outcome": "new",
+      "anchor": 20,
+      "focus": 20,
+      "wallMs": 3.46
+    },
+    {
+      "id": 21,
+      "group": "E",
+      "calls": [],
+      "references": [],
+      "outcome": "new",
+      "anchor": 21,
+      "focus": 21,
+      "wallMs": 2.4
+    },
+    {
+      "id": 22,
+      "group": "E",
+      "calls": [],
+      "references": [],
+      "outcome": "new",
+      "anchor": 22,
+      "focus": 22,
+      "wallMs": 2.73
+    },
+    {
+      "id": 23,
+      "group": "E",
+      "calls": [],
+      "references": [],
+      "outcome": "new",
+      "anchor": 23,
+      "focus": 23,
+      "wallMs": 9.1
+    },
+    {
+      "id": 24,
+      "group": "E",
+      "calls": [],
+      "references": [],
+      "outcome": "new",
+      "anchor": 24,
+      "focus": 24,
+      "wallMs": 1.75
+    },
+    {
+      "id": 25,
+      "group": "E",
+      "calls": [],
+      "references": [],
+      "outcome": "new",
+      "anchor": 25,
+      "focus": 25,
+      "wallMs": 1.85
+    }
+  ]
+}

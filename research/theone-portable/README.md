@@ -16,6 +16,8 @@ node --test tests/*.test.js
 
 ## 研究入口
 
+- [多话题回放](bench/README.md) 包含离线规则基线、可选的 Bedrock 真实推理和逐轮评分。
+
 - [bridge.js](bridge.js) 连接分类、前台焦点、会话历史和执行后端。
 - [tests/bridge.test.js](tests/bridge.test.js) 包含 17 项新增测试。其余 10 个测试文件来自上游，共 81 项。初次离线验证记录见 [TESTS.txt](TESTS.txt)。
 - [extract.mjs](extract.mjs) 生成 src 下的模块及上游测试。重建会覆盖生成文件，长期保留的适配修改应写入提取脚本或独立模块。

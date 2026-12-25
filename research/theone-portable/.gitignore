@@ -1,0 +1,3 @@
+# Local transcripts and state
+*.sqlite
+*.sqlite-*
